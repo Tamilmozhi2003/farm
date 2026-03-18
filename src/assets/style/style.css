@@ -1,0 +1,118 @@
+.category-card {
+  border-radius: 20px;
+  transition: 0.3s;
+  background: white;
+}
+.category-card:hover {
+  transform: translateY(-10px);
+  background: #198754;
+  color: white;
+}
+.category-icon {
+  font-size: 40px;
+}
+.offer-card {
+  border-radius: 20px;
+  transition: 0.3s;
+  border: none;
+}
+.offer-card:hover {
+  transform: translateY(-10px);
+  color: rgb(208, 66, 66);
+}
+.offer-icon {
+  font-size: 40px;
+}
+.product-card {
+  border-radius: 20px;
+  transition: 0.3s;
+  overflow: hidden;
+}
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+.product-img {
+  height: 180px;
+  object-fit: cover;
+}
+.price {
+  font-weight: bold;
+  color: #198754;
+  font-size: 18px;
+}
+.old-price {
+  text-decoration: line-through;
+  color: gray;
+  font-size: 14px;
+}
+.badge-offer {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+}
+
+
+.contact-card {
+  border-radius: 15px;
+  transition: 0.3s;
+}
+.contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.contact-icon {
+  font-size: 30px;
+  color: #198754;
+}
+
+.form-control {
+  border-radius: 10px;
+  box-shadow: none;
+}
+
+.btn-custom {
+  background-color: #198754;
+  color: white;
+  border-radius: 25px;
+}
+.btn-custom:hover {
+  background-color: #145c32;
+}
+/* Mobile view improvements */
+@media (max-width: 576px) {
+  footer {
+    text-align: center;
+  }
+
+  footer .row > div {
+    margin-bottom: 1rem;
+  }
+
+  footer h4,
+  footer h6 {
+    margin-bottom: 8px;
+  }
+
+  footer ul {
+    padding-left: 0;
+  }
+
+  footer ul li {
+    margin-bottom: 6px;
+  }
+
+  footer .d-flex {
+    justify-content: center;
+  }
+
+  footer .fs-5 {
+    font-size: 20px;
+    padding: 6px;
+  }
+
+  footer p {
+    margin-bottom: 6px;
+  }
+}
